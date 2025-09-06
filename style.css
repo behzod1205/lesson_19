@@ -1,0 +1,249 @@
+html, body{
+    height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #eee;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.hero_wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.library{
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    transition: transform 0.3s ease;
+
+    width: 900px;
+    max-width: 95%;
+}
+
+.library:hover {
+    transform: translateY(-4px);
+}
+
+.book_collection{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.book{
+    color: white;
+    font-size: 22px;
+    width: 250px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 10px;
+    border-radius: 10px;
+    background: #1c1c1c;
+    margin-top: 30px;
+    cursor: pointer; 
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.book:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+
+.book_collection img{
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.main_btns{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.btn_xarid{
+    width: 80px;
+    height: 40px;
+    border-radius: 5px;
+    border: 0;
+    background-color: #00d4ff;
+    font-size: 15px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.btn_savat{
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 0;
+    background-color: #00d4ff;
+    font-size: 15px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.book_collection button:hover{
+    cursor: pointer;
+    background-color: blue;
+}
+
+.book_description{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.img_desc img{
+    width: 400px;
+    height: 600px;
+    object-fit: cover;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin-left: 50px;
+    border-radius: 10px;
+    box-shadow: 10px 5px 5px;
+    transition: transform 0.3s ease;
+}
+
+.img_desc img:hover{
+    transform: translateY(-5px);
+    cursor: grab;
+}
+
+.description{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 40px;
+}
+
+.description h3{
+    font-size: 50px;
+    margin-top: 0;
+}
+
+.forms{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.form_wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    background: rgba(80, 89, 99, 0.15);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    height: 400px;
+    max-width: 320px;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(8, 9, 10, 0.3);
+    text-align: center;
+}
+
+.form_wrapper h3{
+    font-size: 30px;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.buttons input{
+    width: 85px;
+    height: 40px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 35px;
+    border: none;
+}
+
+.form_wrapper .btns{
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    background-color: #00d4ff;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.form_wrapper .btns:hover{
+    background-color: blue;
+    cursor: pointer;
+}
+
+#btnMinus,
+#btnPlus{
+    height: 50px;
+    width: 75px;
+    border-radius: 5px;
+    background-color: lime;
+    border: none;
+    font-size: 35px;
+    color: white;
+}
+
+.button_3{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.b_desc{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background: rgba(80, 89, 99, 0.15);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    height: 400px;
+    max-width: 400px;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(8, 9, 10, 0.3);
+    text-align: center;
+}
+
+
+.hero__wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
